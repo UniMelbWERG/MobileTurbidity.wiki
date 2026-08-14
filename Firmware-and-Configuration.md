@@ -1,6 +1,6 @@
 # Firmware (PauloPaperMobileSed_rj.ino) and Configuration (CFG_1.txt)
 
-This page provides comprehensive guidance on reading, uploading, and configuring the Mobile Turbidity System firmware and configuration file.
+This page provides guidance on reading, uploading, and configuring the Mobile Turbidity System firmware and configuration file.
 
 ---
 
@@ -174,6 +174,8 @@ turbPd            = 100;        // Delay between turbidity reads (milliseconds)
 ### ALS Calibration (Temperature Compensation)
 
 The ALS Water Level Sensor output varies with temperature. Calibration uses **linear interpolation** between calibration points.
+
+Factory calibration parameters are included in the CFG_1.txt file as a default but can be changed if required.
 
 **Example**:
 ```
