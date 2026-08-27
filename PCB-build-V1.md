@@ -1,9 +1,6 @@
-This is the first version of miniturisation of Paulo's mobile turbidity logger, which:
-* incorporates a pump to draw the sample into the turbidity sensor, then purges again to leave the sensor in air to minimise biofouling
-* has an onboard sd card to record turbidity readings in air and water, sensor temperature, logger temperature and open water temperature
-* has solar charging for the 6000mAh LiPo battery
-* sends data via LoRa radio to our site gateway, then via 4G to our shiny server for storage and dashboarding.
-
-This is all enclosed in a waterproof buoy constructed of PVC pressure pipe and camlock fitting, this will be secured to the wetland floor using a chain as anchor.
+This is based off the MELT logger with some modifications:
+* It has an onboard motor driver https://www.pololu.com/product/713 to facilitate pump control in both directions, this also provides a speed control option which we are setting at 100% for V1
+* Rather than use the solar regulator onboard the Sparkfun Pro RF, we are using the Maker MPPT 1a lithium solar charge controller (https://www.makerstore.com.au/product/mb-elc-pv-mppt-1s/) connected directly to the VIN pin, this stops the unti from restarting.
+The 5v step-up regulator supplying the ADC has been swapped for the Pololu step-up/step-down regulator https://www.pololu.com/product/4084 to eliminate solar power interference.
 
 
