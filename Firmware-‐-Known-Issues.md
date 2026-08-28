@@ -36,3 +36,4 @@ Very consistent behaviour. Effect of ALS sensor, only on initial read. Doesn't m
 
 Tried restoring old commits. error reproduced with code back to 2023. 
 
+To do: see if issue is replicated on a MELT board. 
