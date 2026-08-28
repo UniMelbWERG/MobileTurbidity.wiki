@@ -32,5 +32,7 @@ OUT:
 3. wet start: succeeded. Then taken out of water: continued to succeed. Then put back in water: continued to succeed. 
 4. dry start: failed on measure 2
 
-Very consistent behaviour. Effect of ALS sensor, only on initial read.
+Very consistent behaviour. Effect of ALS sensor, only on initial read. Doesn't matter if the value is negative or positive, jsut that it's less than minh2o (20mm). 
+
+Tried restoring old commits. error reproduced with code back to 30/7/26. 
 
