@@ -34,5 +34,5 @@ OUT:
 
 Very consistent behaviour. Effect of ALS sensor, only on initial read. Doesn't matter if the value is negative or positive, jsut that it's less than minh2o (20mm). 
 
-Tried restoring old commits. error reproduced with code back to 30/7/26. 
+Tried restoring old commits. error reproduced with code back to 2023. 
 
