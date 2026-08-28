@@ -6,5 +6,31 @@ Can change turbidity values to integer if helpful.
 Intermittent fault - ADC values passing to string incorrectly (e.g. turbidity reading > 5000 mV). Actual ADC voltages were correct Sometimes, restarting fixed the issue. Uploading blink.ino and then re-uploading code fixed the issue at other times.
 IN is particularly problematic. Uploaded blink.ino and then re-uploaded code at 9:46, fixing the issue temporarily. Issue restarted at 10:14 while unit was running, after 28 measures. 
 Also happened to OUT after re-uploading code, but then returned to normal after restart at 11:32.
+Also happening to SED after re-uploading code
 
+SED: dry start (ALS sensor out of water): failed on measure 2 repeatedly. wet start (ALS sensor in water): succeeded repeatedly. 
+
+repeated start-up tests:
+SED:
+1. dry start: failed on measure 2
+2. dry start: failed on measure 2
+3. wet start: succeeded
+4. dry start: failed on measure 2
+5. dry start: failed on measure 2
+6. wet start: succeeded
+7. wet start: succeeded. Then taken out of water: continued to succeed. Then put back in water: continued to succeed. 
+
+IN:
+1. dry start: failed on measure 2
+2. dry start: failed on measure 2. Then put in water: continued to fail
+3. wet start: succeeded. Then taken out of water: continued to succeed. Then put back in water: continued to succeed. 
+4. dry start: failed on measure 2
+
+OUT: 
+1. dry start: failed on measure 2
+2. dry start: failed on measure 2. Then put in water: continued to fail
+3. wet start: succeeded. Then taken out of water: continued to succeed. Then put back in water: continued to succeed. 
+4. dry start: failed on measure 2
+
+Very consistent behaviour. Effect of ALS sensor, only on initial read.
 
