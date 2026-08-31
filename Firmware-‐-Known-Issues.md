@@ -39,6 +39,8 @@ Tried restoring old commits. error reproduced with code back to 2023.
 To do: see if issue is replicated on a MELT board. 
 
 01/09/2026
+
 the problem still occurs on measure 2 on melt boards with 3-12V and 3-5V regulators onboard but without motor driver breakout!
 the problem does not occur at all on melt boards with only a 3-12V regulator!
+
 
