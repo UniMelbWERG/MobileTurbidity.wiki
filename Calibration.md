@@ -36,8 +36,8 @@ Insights: calibration is linear. Calibration slope is similar between all three 
 * Set turbidibuoy to read every 1 minute, switch on (ensure level sensor is in > 20 mm of water), and encapsulate. Put a small tube from the outlet hole at the top to prevent water going everywhere.
 * Hang turbidibuoy from a large retort stand or similar
 * Start with less concentrated sample and work up 
-* Pour a small amount of standard into a glass dish (triple rinse first) then allow the turbidibuoy to draw a sample to single-rinse tubing and sensor. Discard standard
-* Pour another small amount of standard into the glass dish then allow the turbidibuoy to draw a sample three times. Allow return water to go back into the glass dish to save standard.
+* Pour a small amount of standard into a clean shallow dish (rinse first) then allow the turbidibuoy to draw a sample to single-rinse tubing and sensor. Discard standard
+* Pour another small amount of standard into the dish then allow the turbidibuoy to draw a sample three times. Allow return water to go back into the glass dish to save standard.
 * Record times of each sample and NTU of standard. Ideally, watch data string in terminal using a LoRA antenna, so that data can be verified live.
 * Repeat with other standards
 * Rinse well with tap water
