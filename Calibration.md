@@ -9,6 +9,7 @@ For the following plot, temperature compensation of -10.1 mV/degC has been appli
 
 <img width="346" height="240" alt="image" src="https://github.com/user-attachments/assets/efdea373-69fc-49c4-8ad3-08a1620e408b" />
 
+Insights: calibration is linear. 
 
 # SED, IN and OUT nodes calibration - 31 August 2026
 * Completely encapsulated to prevent light ingress
@@ -26,6 +27,8 @@ For the following plots, temperature compensation of -10.1 mV/degC has been appl
 <img width="347" height="242" alt="image" src="https://github.com/user-attachments/assets/d9b8a059-ac60-47d4-887f-236bc3f85933" />
 
 <img width="347" height="256" alt="image" src="https://github.com/user-attachments/assets/299a090a-63f0-4aa1-9926-ffbd6918b981" />
+
+Insights: calibration is linear. Calibration slope is similar between all three units.
 
 
 # Standard calibration procedure - three point calibration
