@@ -25,7 +25,7 @@ IN:
 2. dry start: failed on measure 2. Then put in water: continued to fail
 3. wet start: succeeded. Then taken out of water: continued to succeed. Then put back in water: continued to succeed. 
 4. dry start: failed on measure 2
-
+ 
 OUT: 
 1. dry start: failed on measure 2
 2. dry start: failed on measure 2. Then put in water: continued to fail
@@ -37,3 +37,8 @@ Very consistent behaviour. Effect of ALS sensor, only on initial read. Doesn't m
 Tried restoring old commits. error reproduced with code back to 2023. 
 
 To do: see if issue is replicated on a MELT board. 
+
+01/09/2026
+the problem still occurs on measure 2 on melt boards with 3-12V and 3-5V regulators onboard but without motor driver breakout!
+the problem does not occur at all on melt boards with only a 3-12V regulator!
+
