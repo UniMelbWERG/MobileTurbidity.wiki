@@ -56,5 +56,7 @@ might be good to go forward with a script based off Kai's ADC program but work i
 tried v107 on the turbidibuoy using 3 adc channels and it worked fine, could not fault it with channel 0 level.
 Now to add the motor driver control to check for problems...
 
+check that making adc2 measure into int rather than float is causing issues?
+
 
 
