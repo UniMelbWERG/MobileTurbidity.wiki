@@ -54,7 +54,7 @@ perhaps this is a problem that was on V105 and not V107??
 might be good to go forward with a script based off Kai's ADC program but work in median rather that mean adc results, this could incorporate the sediment adc measures instead of doing them seperately...
 
 tried v107 on the turbidibuoy using 3 adc channels and it worked fine, could not fault it with channel 0 level.
-Now to add the motor driver control to check for problems...
+Now to add the motor driver control to check for problems...  program changes up to the start of the loop are compiling and not causing level issues..continue to edit loop..
 
 check that making adc2 measure into int rather than float is causing issues?
 
