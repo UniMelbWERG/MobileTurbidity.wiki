@@ -47,7 +47,11 @@ using a melt board with the 2 regulators, measuring the voltages going into the 
 
 tried shortening the "datastring" by commenting out filesize and upload_time but no improvement...
 
-next try measuring the voltages oof the fI2C bus to make sure it doesn't exceed 3.3V...  Result: I2C doesn't exceed 3.3V from GND
+next try measuring the voltages of the I2C bus to make sure it doesn't exceed 3.3V...  Result: I2C doesn't exceed 3.3V from GND
+
+perhaps this is a problem that was on V105 and not V107??
+
+might be good to go forward with a script based off Kai's ADC program but work in median rather that mean adc results, this could incorporate the sediment adc measures instead of doing them seperately...
 
 
 
