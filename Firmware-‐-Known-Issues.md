@@ -47,7 +47,8 @@ using a melt board with the 2 regulators, measuring the voltages going into the 
 
 tried shortening the "datastring" by commenting out filesize and upload_time but no improvement...
 
-next try measuring the voltages oof the fI2C bus to make sure it doesn't exceed 3.3V...
+next try measuring the voltages oof the fI2C bus to make sure it doesn't exceed 3.3V...  Result: I2C doesn't exceed 3.3V from GND
+
 
 
 
