@@ -43,4 +43,11 @@ To do: see if issue is replicated on a MELT board.
 the problem still occurs on measure 2 on melt boards with 3-12V and 3-5V regulators onboard but without motor driver breakout!
 the problem does not occur at all on melt boards with only a 3-12V regulator!
 
+using a melt board with the 2 regulators, measuring the voltages going into the ADC make sense (don't agree with the data produced through the I2C bus.
+
+tried shortening the "datastring" by commenting out filesize and upload_time but no improvement...
+
+next try measuring the voltages oof the fI2C bus to make sure it doesn't exceed 3.3V...
+
+
 
