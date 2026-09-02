@@ -49,15 +49,18 @@ tried shortening the "datastring" by commenting out filesize and upload_time but
 
 next try measuring the voltages of the I2C bus to make sure it doesn't exceed 3.3V...  Result: I2C doesn't exceed 3.3V from GND
 
-perhaps this is a problem that was on V105 and not V107??
+p/erhaps this is a problem that was on V105 and not V107??
 
 might be good to go forward with a script based off Kai's ADC program but work in median rather that mean adc results, this could incorporate the sediment adc measures instead of doing them seperately...
 
+2/09/2026
 tried v107 on the turbidibuoy using 3 adc channels and it worked fine, could not fault it with channel 0 level.
 Now to add the motor driver control to check for problems...  program changes up to the start of the loop are compiling and not causing level issues..continue to edit loop..
 
 check that making adc2 measure into int rather than float is causing issues?
 
-this code is used to clear the old adc values on version 107 (ADS1X15.h), this might help...
+this code is used to clear the old adc values on version 107 (ADS1X15.h):
+ sensor.adc[adcChannel].measure[0] = 0;   // Reset or clear any previous voltage reading for the first sample ([0]) of the selected ADC channel, this might help...
 
-
+3/09/2026
+V107 with additional turbidibuoy code now compiles except for one line 
