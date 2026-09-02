@@ -58,5 +58,6 @@ Now to add the motor driver control to check for problems...  program changes up
 
 check that making adc2 measure into int rather than float is causing issues?
 
+this code is used to clear the old adc values on version 107 (ADS1X15.h), this might help...
 
 
