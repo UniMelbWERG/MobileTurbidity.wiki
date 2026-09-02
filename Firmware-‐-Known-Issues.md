@@ -60,7 +60,8 @@ Now to add the motor driver control to check for problems...  program changes up
 check that making adc2 measure into int rather than float is causing issues?
 
 this code is used to clear the old adc values on version 107 (ADS1X15.h):
- sensor.adc[adcChannel].measure[0] = 0;   // Reset or clear any previous voltage reading for the first sample ([0]) of the selected ADC channel, this might help...
+
+ sensor.adc[adcChannel].measure[0] = 0;   // Reset or clear any previous voltage reading for the first sample ([0]) of the selected ADC channel
 
 3/09/2026
 V107 with additional turbidibuoy code now compiles except for one line 
