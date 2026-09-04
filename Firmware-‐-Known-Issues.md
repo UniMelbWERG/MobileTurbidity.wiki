@@ -65,3 +65,6 @@ this code is used to clear the old adc values on version 107 (ADS1X15.h):
 
 3/09/2026
 V107 with additional turbidibuoy code now compiles except for one line 
+
+4/9/2026 KR
+To do - investigate why ADC library (<DFRobot_ADS1115.h>) is different from MELT (ADS1X15.h) and if ADS1X15.h can be used.
