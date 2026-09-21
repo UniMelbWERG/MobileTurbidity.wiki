@@ -1,4 +1,4 @@
-For the first test of the OUT node we placed the system in an open black bin, partially filled with water, and left out in the sun on an hourly timestep for 2 1/2 days. While that was running, the SED and IN nodes were logging indoors (no solar) on a one minute timestep but with their pumps disconnected. 
+<img width="620" height="248" alt="Screenshot 2026-09-22 085712" src="https://github.com/user-attachments/assets/a89799b7-396a-49b6-b508-dfa8e0b1cc64" />For the first test of the OUT node we placed the system in an open black bin, partially filled with water, and left out in the sun on an hourly timestep for 2 1/2 days. While that was running, the SED and IN nodes were logging indoors (no solar) on a one minute timestep but with their pumps disconnected. 
 Upon inspection post-test, we noticed a loose connection on the solar input which may explain the poor solar charging performance.
 
 With the OUT systm indoors, we used the OTII 3 power monitoring system to analyse the power usage.
@@ -11,4 +11,5 @@ Next step was to measure static/non-powered resistance of the supply terminals. 
 
 
 
+<img width="620" height="248" alt="Screenshot 2026-09-22 085712" src="https://github.com/user-attachments/assets/097cc450-23fe-406a-9b66-16e311f16130" />
 
