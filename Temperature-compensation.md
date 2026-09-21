@@ -65,6 +65,7 @@ SED | YSI standard - diluted | 467 | 15 | 24.2 | -9.3 | measurements at 2 temper
 SED | YSI standard | 121 | 16.6 | 24.3 | -11.8 | measurements at 2 temperatures, 3 days apart
 SED | YSI standard - diluted | 60.5 | 15.1 | 24.1 | -11.2 | measurements at 2 temperatures, 3 days apart
 SED | RO water | 0 | 15.1 | 23.4 | -11 | measurements at 2 temperatures, 3 days apart
+OUT | Tap Water | unknown (low) | 
 
 
 
@@ -79,6 +80,11 @@ Linear relationship: -10.1 mV/degC
 
 <img width="360" height="217" alt="image" src="https://github.com/user-attachments/assets/5c94de10-7af0-43d7-b1ec-418d7bfd7c15" />
 
+## Node: OUT tested with tap water from 16/9/2026 to 21/9/2026
+Temperature range 7.25 - 34.5 degC, with both cooling and warming periods.
+Linear relationship: -5.45 mV/degC
+
+<img width="443" height="231" alt="image" src="https://github.com/user-attachments/assets/4b23c0ea-068d-4721-aa9f-450d3edf4bda" />
 
 
 For comparison:
