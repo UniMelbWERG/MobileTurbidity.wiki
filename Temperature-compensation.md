@@ -65,7 +65,7 @@ SED | YSI standard - diluted | 467 | 15 | 24.2 | -9.3 | measurements at 2 temper
 SED | YSI standard | 121 | 16.6 | 24.3 | -11.8 | measurements at 2 temperatures, 3 days apart
 SED | YSI standard - diluted | 60.5 | 15.1 | 24.1 | -11.2 | measurements at 2 temperatures, 3 days apart
 SED | RO water | 0 | 15.1 | 23.4 | -11 | measurements at 2 temperatures, 3 days apart
-OUT | Tap Water | unknown (low) | 
+OUT | Tap Water | unknown (low) | 7.25 | 34.5 | -5.45 | continuous measurement over ~5 days in black bucket outside
 
 
 
