@@ -7,7 +7,8 @@ We should be able to significantly reduce this as the MELT logger system is capa
 
 During the test, the OUT and IN loggers drew very similar power, keep in mind that OUT was on hourly timestep but hav the pump connected and the IN logger was on a one minute timestep but no pump connected.
 
-Next step was to measure static/non-powered resistance of the supply terminals. After removing the battery, we measured the resistance across supply terminals which came to 700k ohms. This equates to 4.2V/700kohm = 10uA. This is negligable draw.
-
 <img width="620" height="248" alt="Screenshot 2026-09-22 085712" src="https://github.com/user-attachments/assets/097cc450-23fe-406a-9b66-16e311f16130" />
+
+
+Next step was to measure static/non-powered resistance of the supply terminals. After removing the battery, we measured the resistance across supply terminals which came to 700k ohms. This equates to 4.2V/700kohm = 10uA. This is negligable draw.
 
