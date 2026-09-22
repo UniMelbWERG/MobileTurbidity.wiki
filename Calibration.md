@@ -35,7 +35,7 @@ Insights: calibration is linear. Calibration slope is similar between all three 
 * Prepare standards: 0 NTU (RO Water), 121 NTU (YSI standard), 934 NTU (YSI standard) 
 * Set turbidibuoy to read every 1 minute, switch on (ensure level sensor is in > 20 mm of water), and encapsulate. Put a small tube from the outlet hole at the top to prevent water going everywhere.
 * Hang turbidibuoy from a large retort stand or similar
-* Connect small tube to outflow at top of turbidibuoy and direct to waste vessel (later can be directed back into sample dish)
+* Connect small tube to outflow at top of turbidibuoy and direct to waste vessel (later can be directed back into sample dish). Make sure outlet does not suck up discarded sample
 * Start with less concentrated sample and work up 
 * Pour a small amount of standard into a clean shallow dish (rinse first) then allow the turbidibuoy to draw a sample to single-rinse tubing and sensor. Discard standard
 * Pour another small amount of standard into the dish then allow the turbidibuoy to draw a sample three times. Allow return water to go back into the glass dish to save standard.
