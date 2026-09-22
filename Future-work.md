@@ -3,5 +3,5 @@
 1. Integrate MPPT solar charger and turbidity sensor and temp sensor resistors onto the PCB.
 1. Add a second disk at the bottom of the PCB to mount the  turb and temp sensors and add a keyway for aligning the board with the polyglands.
 
-NEXT Project
+**NEXT Project:**
 1. Look into integrating the turbidibuoy into stormwater pit lids for Michael.
