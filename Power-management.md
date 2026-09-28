@@ -15,5 +15,7 @@ At first test of the V017 system, the deep sleep cycle was consuming 11mA or 46 
 We should be able to significantly reduce this as the MELT logger system is capable of 1.6mW!
 <img width="1317" height="505" alt="image" src="https://github.com/user-attachments/assets/b206534b-b88c-4112-ba85-aecb879885d8" />
 
+**28/09/26**
+Since the above trace, the code was changed to bring the sleep current down from 11mA to 1mA. This was done by changing the status of 
 
 
