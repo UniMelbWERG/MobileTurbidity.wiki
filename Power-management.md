@@ -16,6 +16,7 @@ We should be able to significantly reduce this as the MELT logger system is capa
 <img width="1317" height="505" alt="image" src="https://github.com/user-attachments/assets/b206534b-b88c-4112-ba85-aecb879885d8" />
 
 **28/09/26**
+
 Since the above trace, the code was changed to bring the sleep current down from 11mA to 1mA. This was done by changing the status of SLEEP_ENABLED to 'true' and adding 'turnOff12V()' to the start of 'void sleep'. This code has been uploaded to the 3 turbidibuoys and they still behave well. Hopefully this will result in battery life of at least 1 month on an hourly timestep but this needs to be tested outdoors to confirm.
 
 
