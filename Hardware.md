@@ -21,6 +21,8 @@ https://valvewarehouseaustralia.com.au/products/pressure-pvc-pipe-fitting-valve-
 https://valvewarehouseaustralia.com.au/products/pressure-pvc-pipe-fitting-cap-socket
 
 1 - M8 stainless steel eyelet for connecting anchor chain
+    https://www.bunnings.com.au/taskmaster-8-x-80mm-316-stainless-steel-eye-bolt-nut_p0238000?store=6425&gclsrc=aw.ds&gad_source=1&gad_campaignid=21122993677&gbraid=0AAAAADtbEB-nsnjtGirsEK1jnJvhpv9DH&gclid=CjwKCAjwoOjVBhArEiwAUwDakwXIqOEbbSLa-EOqWKireb2AO4rpixXo2TOCqIevv0pvc_pIiINuXxoClfkQAvD_BwE
+
 
 1 - m25 Nylon cable gland (for sediment sample tube entry)
 
