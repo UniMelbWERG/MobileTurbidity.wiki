@@ -1,5 +1,9 @@
 ### Navigation
 * [[Home]]
 * [[Housing]]
-* [[Advanced Usage]]
-* [[Troubleshooting]]
+* [[Sensors]]
+* [[Plumbing]]
+* [[Plumbing]]
+* [[Plumbing]]
+* [[Plumbing]]
+* [[Plumbing]]
