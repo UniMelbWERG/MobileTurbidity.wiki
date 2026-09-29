@@ -7,10 +7,11 @@ PCB
 Pins and wiring
 
 **Encapsulation:**
-female to female camlock to BSP 100mm poly 100mm :
+
+Female to female camlock to BSP 100mm poly 100mm :
 https://valvewarehouseaustralia.com.au/products/philmac-camlock-fitting-type-d-female-coupling-female-bsp
 
-male camlock cap 100mm poly 100mm :
+Male camlock cap 100mm poly 100mm :
 https://valvewarehouseaustralia.com.au/products/philmac-poly-camlock-fitting-type-dp-male-adaptor-dust-plug
 
 Pressure PVC Valve Socket Male BSP 100mm Thread Pipe Fitting 100mm :
