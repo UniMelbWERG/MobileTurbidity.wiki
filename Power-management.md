@@ -13,7 +13,9 @@ Next step was to measure static/non-powered resistance of the supply terminals. 
 With the OUT systm indoors, we used the OTII 3 power monitoring system to analyse the power usage.
 At first test of the V017 system, the deep sleep cycle was consuming 11mA or 46 mW at 4.2V.
 We should be able to significantly reduce this as the MELT logger system is capable of 1.6mW!
+
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/b206534b-b88c-4112-ba85-aecb879885d8" />
+
 
 **28/09/26**
 
