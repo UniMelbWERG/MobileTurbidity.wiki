@@ -5,7 +5,7 @@ Upon inspection post-test, we noticed a loose connection on the solar input whic
 
 During the test, the OUT and IN loggers drew very similar power, keep in mind that OUT was on hourly timestep but hav the pump connected and the IN logger was on a one minute timestep but no pump connected.
 
-<img width="500"  alt="Screenshot 2026-09-22 085712" src="https://github.com/user-attachments/assets/097cc450-23fe-406a-9b66-16e311f16130" />
+<img width="800"  alt="Screenshot 2026-09-22 085712" src="https://github.com/user-attachments/assets/097cc450-23fe-406a-9b66-16e311f16130" />
 
 
 Next step was to measure static/non-powered resistance of the supply terminals. After removing the battery, we measured the resistance across supply terminals which came to 700k ohms. This equates to 4.2V/700kohm = 10uA. This is negligable draw.
@@ -14,7 +14,7 @@ With the OUT systm indoors, we used the OTII 3 power monitoring system to analys
 At first test of the V017 system, the deep sleep cycle was consuming 11mA or 46 mW at 4.2V.
 We should be able to significantly reduce this as the MELT logger system is capable of 1.6mW!
 
-<img width="500"  alt="image" src="https://github.com/user-attachments/assets/b206534b-b88c-4112-ba85-aecb879885d8" />
+<img width="800"  alt="image" src="https://github.com/user-attachments/assets/b206534b-b88c-4112-ba85-aecb879885d8" />
 
 
 **28/09/26**
