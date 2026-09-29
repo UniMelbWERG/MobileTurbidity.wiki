@@ -29,6 +29,6 @@ https://valvewarehouseaustralia.com.au/products/pressure-pvc-pipe-fitting-cap-so
 
 1 - m12 Nylon cable gland (for open water temperature sensor mounting)
 
-**Plumbing**
+**Plumbing**/n
 From the open water, the sample is drawn through the housing wall via a 13mm silicone tube (autosampler tube) which is sealed with a 25mm nylon cable gland, this is connected to the turbidity sensor then another 13mm silicone tube and a luer lock tube using a modified syringe body as an adapter. The luer lock tube is routed through the acrylic mounting disk and connected to the sampling pump intake. The pump outlet is connected using more luer lock tubing to the exit port on the camlock cap. The camlock cap also has a walking cane style 4mm poly pressure vent with the vent facing downwards, this is to equalize pressure with atmosphere for the level sensor atmospheric pressure compensation.
 
