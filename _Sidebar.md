@@ -1,5 +1,5 @@
 ### Navigation
 * [[Home]]
-* [[Getting Started]]
+* [[Housing]]
 * [[Advanced Usage]]
 * [[Troubleshooting]]
