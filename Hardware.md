@@ -25,6 +25,6 @@ https://valvewarehouseaustralia.com.au/products/pressure-pvc-pipe-fitting-cap-so
 
 1 - m25 Nylon cable gland (for sediment sample tube entry)
 
-1 - m20 Nylon cable gland (for level sensor cable entry)
+1 - m16 Nylon cable gland (for level sensor cable entry)
 
 1 - m12 Nylon cable gland (for open water temperature sensor mounting)
