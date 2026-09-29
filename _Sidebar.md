@@ -7,4 +7,4 @@
 * [[Power management]]
 * [[Temperature compensation]]
 * [[Future work]]
-* [[Firmware - Known Issues]]
+* [[Firmware-Known Issues]]
