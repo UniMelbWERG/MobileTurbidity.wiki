@@ -1,12 +1,17 @@
 Onboard the Turbidibuoy, we have the following sensors:
-1. Water level sensor
+1. Water level sensor - ALS pressure transducer vented for atmospheric pressure compensation, 12V supply, 1-5V signal
 
-1. Turbidity sensor
+1. Turbidity sensor - 
 
-1. Leak detection sensor
+1. Leak detection sensor - This is made from two nickel-plated screws connected to channel 2 of the ADC using a pull-down resistor
+<img width="1500"  alt="20260914_153611" src="https://github.com/user-attachments/assets/d308589f-c945-4fb5-84f6-581e4d6bc1a7" />
 
-additionally, we have three temperature sensors for temperature compensation and data interpretation
 
-1. Real-time clock temperature
-2. Open water temperature
-3. Turbidity sensor temperature
+Additionally, we have three sensors for temperature compensation and data interpretation
+
+1. Real-time clock temperature - Comes integrated on the RTC breakout board
+2. Open water temperature - 1-wire waterproof temperature sensor
+3. Turbidity sensor temperature - 1-wire temperature sensor, transistor-type body
+<img width="1500" alt="2505b" src="https://github.com/user-attachments/assets/c175514a-062f-4e3c-83a9-22534885875b" />
+<img width="1500"  alt="20260520_110607" src="https://github.com/user-attachments/assets/d659aa17-de5b-4974-8001-c28f5539c6fe" />
+
