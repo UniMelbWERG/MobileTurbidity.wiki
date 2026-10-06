@@ -1,10 +1,11 @@
 ### Navigation
 * [[Home]]
-* [[Housing]]
-* [[Sensors]]
-* [[Plumbing]]
-* [[Wiring]]
-* [[PCB build V1]]
+* **Hardware**
+    * [[Housing]]
+    * [[Sensors]]
+    * [[Plumbing]]
+    * [[Wiring]]
+    * [[PCB build V1]]
 * [[Power management]]
 * [[Temperature compensation]]
 * [[Future work]]
