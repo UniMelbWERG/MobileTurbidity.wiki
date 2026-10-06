@@ -7,6 +7,7 @@
     * [[Wiring]]
     * [[PCB build V1]]
 * [[Power management]]
-* [[Temperature compensation]]
+* **Calibration**
+    * [[Temperature compensation]]
 * [[Future work]]
 * [[Firmware ‐ Known Issues]]
