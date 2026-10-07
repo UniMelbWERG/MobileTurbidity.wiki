@@ -5,7 +5,7 @@ The 5v step-up regulator supplying the ADC has been swapped for the Pololu step-
 
 
 <img width="400" alt="Turbidibuoy_V1" src="https://github.com/user-attachments/assets/e3fe015a-17fb-4229-ba82-a344d00745b3" />
-<img width="400" height="2000" alt="20261008_094040" src="https://github.com/user-attachments/assets/5a684a20-6212-4cf9-baec-7b81db69cdbc" />
+<img width="400" alt="20261008_094040" src="https://github.com/user-attachments/assets/5a684a20-6212-4cf9-baec-7b81db69cdbc" />
 
 The PCB is mounted on a 6mm thick acrylic base that fits neatly inside the turbidibuoy housing. The disc component is 97mm diameter and the rectangular component is 69mm x 152mm. The mounting screws are nylon M3 and the holes are threaded to suit.
 
