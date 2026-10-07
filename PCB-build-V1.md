@@ -4,7 +4,7 @@ This is based off the MELT logger with some modifications:
 The 5v step-up regulator supplying the ADC has been swapped for the Pololu step-up/step-down regulator https://www.pololu.com/product/4084 to eliminate solar power interference. The usual MELT on/off switch has been replaced with a double-pole double-throw rocker switch from Jaycar https://www.jaycar.com.au/dpst-neon-illuminated-mini/p/SK0995 , this is mounted on the top side of the acrylic disk so the unit can be controlled without taking the PCB assembly out of the PVC housing.
 
 
-<img width="400" alt="Turbidibuoy_V1" src="https://github.com/user-attachments/assets/214a876f-3181-4f73-a1c7-42a803e61077" />
+
 
 <img width="400" alt="20261008_094040" src="https://github.com/user-attachments/assets/5a684a20-6212-4cf9-baec-7b81db69cdbc" />
 
