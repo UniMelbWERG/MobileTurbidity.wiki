@@ -8,8 +8,8 @@ The 5v step-up regulator supplying the ADC has been swapped for the Pololu step-
 
 The PCB is mounted on a 6mm thick acrylic base that fits neatly inside the turbidibuoy housing.
 
-<img width="1000" alt="20260602_081357" src="https://github.com/user-attachments/assets/d503456a-1b24-473d-a2a6-e896321a18df" />
-<img width="1000" alt="20260602_081321" src="https://github.com/user-attachments/assets/a4a4de4b-1fbb-451d-a271-9b2d6fcc1e76" />
+<img width="400" alt="20260602_081357" src="https://github.com/user-attachments/assets/d503456a-1b24-473d-a2a6-e896321a18df" />
+<img width="400" alt="20260602_081321" src="https://github.com/user-attachments/assets/a4a4de4b-1fbb-451d-a271-9b2d6fcc1e76" />
 
 
 
