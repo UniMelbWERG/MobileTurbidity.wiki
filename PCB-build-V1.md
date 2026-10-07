@@ -4,7 +4,7 @@ This is based off the MELT logger with some modifications:
 The 5v step-up regulator supplying the ADC has been swapped for the Pololu step-up/step-down regulator https://www.pololu.com/product/4084 to eliminate solar power interference.
 
 
-<img width="1000" alt="Turbidibuoy_V1" src="https://github.com/user-attachments/assets/e3fe015a-17fb-4229-ba82-a344d00745b3" />
+<img width="400" alt="Turbidibuoy_V1" src="https://github.com/user-attachments/assets/e3fe015a-17fb-4229-ba82-a344d00745b3" />
 
 The PCB is mounted on a 6mm thick acrylic base that fits neatly inside the turbidibuoy housing.
 
