@@ -1,4 +1,4 @@
-* Each Turbidibuoy sends data via LoRa to our on-site gateway, which forwards MQTT data packets to our Melbourne Uni server, a virtual machine at Melbourne Uni. 
+* Each Turbidibuoy sends data via LoRa to our on-site gateway, this connects with 4G and forwards MQTT data packets to our Melbourne Uni server, a virtual machine at Melbourne Uni. 
 
 * Node-red is used to recieve, format and filter the data then inserts into our Postgres database. Node-red is also used for sending us leak alerts via text messaging using a Twilio account, and directly recieves user-input, wetland outlet, level gauge readings via our dashboard.
 
