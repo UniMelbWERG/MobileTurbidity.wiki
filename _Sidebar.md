@@ -9,9 +9,8 @@
 * [[Power management]]
 * **Calibration**
     * [[Temperature compensation]]
-* **Telemetry and Dashboarding**
-    * [[Telemetry]]
-    * [[Node-red and Database]]
-    * [[Shiny app dashboard]]
+
+* [[Telemetry and Dashboarding]]
+ 
 * [[Future work]]
 * [[Firmware ‐ Known Issues]]
