@@ -9,7 +9,7 @@ Onboard the Turbidibuoy, we have the following sensors:
 <img height="400"  alt="20260914_153611" src="https://github.com/user-attachments/assets/d308589f-c945-4fb5-84f6-581e4d6bc1a7" />
 <img height="400" alt="2505b" src="https://github.com/user-attachments/assets/c175514a-062f-4e3c-83a9-22534885875b" />
 <img height="400"  alt="20260520_110607" src="https://github.com/user-attachments/assets/d659aa17-de5b-4974-8001-c28f5539c6fe" />
-<img height="400"  alt="20260914_153611" src="https://github.com/user-attachments/assets/d308589f-c945-4fb5-84f6-581e4d6bc1a7" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/bc446c87-0e72-46f9-a28e-5b2cf93ca06e" />
 
 The three temperature sensors are for temperature compensation and data interpretation.
 
