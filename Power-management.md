@@ -1,5 +1,8 @@
 Turbidibuoy is powered by a 6000mAh LiPo battery which is maintained by a 0.5watt 6volt solar panel and MPPT solar reglator.
 
+<img  height="200" alt="mppt" src="https://github.com/user-attachments/assets/0ff758b8-cb7d-4f7c-9550-a56ab8eb14d4" />
+
+
 For the first test of the OUT node we placed the system in an open black bin, partially filled with water, and left out in the sun on an hourly timestep for 2 1/2 days. While that was running, the SED and IN nodes were logging indoors (no solar) on a one minute timestep but with their pumps disconnected. 
 Upon inspection post-test, we noticed a loose connection on the solar input which may explain the poor solar charging performance.
 
