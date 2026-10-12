@@ -7,7 +7,9 @@ The internal potentiometer is adjusted to 750 ohms (or as close as possible) to 
 <img height="400" alt="20261012_112159" src="https://github.com/user-attachments/assets/2aded5f3-52d2-4d2b-b45c-bfd69d5407a8" />
 
 
-3. Leak detection sensor - This is made from two nickel-plated screws connected to channel 2 of the ADC using a pull-down resistor
+3. Leak detection sensor - This is made from two nickel-plated screws connected to channel 2 of the ADC using:
+    screw one - connects to the signal voltage input and also a 1.5 M ohm pull-down resistor which is connected to negative.
+    screw two - connects to a 10k ohm resistor in series with 5V+. 
 
 <img height="400" alt="ALS probe" src="https://github.com/user-attachments/assets/0c93a296-b2b7-4b66-a656-857448d2d0e0" />
 <img height="400"  alt="20260914_153611" src="https://github.com/user-attachments/assets/d308589f-c945-4fb5-84f6-581e4d6bc1a7" />
