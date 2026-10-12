@@ -2,6 +2,8 @@ Onboard the Turbidibuoy, we have the following sensors:
 1. Water level sensor - ALS pressure transducer vented for atmospheric pressure compensation, 12V supply, 1-5V signal
 
 1. Turbidity sensor - TST-10, Digikey
+[AAS-920-617C-Thermometrics TST10-022724-web.pdf](https://github.com/user-attachments/files/33316098/AAS-920-617C-Thermometrics.TST10-022724-web.pdf)
+
 
 1. Leak detection sensor - This is made from two nickel-plated screws connected to channel 2 of the ADC using a pull-down resistor
 
