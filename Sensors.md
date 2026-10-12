@@ -9,9 +9,9 @@ The internal potentiometer is adjusted to 750 ohms (or as close as possible) to 
 
 3. Leak detection sensor - This is made from two nickel-plated screws connected to channel 2 of the ADC as follows:
 
-    screw one - connects to the signal voltage input and also a 1.5 M ohm pull-down resistor which is connected to negative.
+    screw one - connects to the signal voltage input and a 1.5 M ohm resistor, the other side of the resistor is connected to negative.
 
-    screw two - connects to a 10k ohm resistor in series with 5V+. 
+    screw two - connects to a 10k ohm resistor, the other side of the resistor is connected to 5V+. 
 
 Both screws are attached to the open-water temperature probe (50mm from the tip of the temp sensor) using heatshrink, the probes are insulated from each other by a seperate heat shrink which comes as part of the open water temperature sensor. They are 
 
