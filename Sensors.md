@@ -4,7 +4,7 @@ Onboard the Turbidibuoy, we have the following sensors:
 2. Turbidity sensor - TST-10, Digikey
 [AAS-920-617C-Thermometrics TST10-022724-web.pdf](https://github.com/user-attachments/files/33316098/AAS-920-617C-Thermometrics.TST10-022724-web.pdf)
 The internal potentiometer is adjusted to 750 ohms (or as close as possible) to obtain sensitive span. 
-<img width="1500" height="2000" alt="20261012_112159" src="https://github.com/user-attachments/assets/2aded5f3-52d2-4d2b-b45c-bfd69d5407a8" />
+<img height="400" alt="20261012_112159" src="https://github.com/user-attachments/assets/2aded5f3-52d2-4d2b-b45c-bfd69d5407a8" />
 
 
 3. Leak detection sensor - This is made from two nickel-plated screws connected to channel 2 of the ADC using a pull-down resistor
@@ -20,8 +20,8 @@ The three temperature sensors are for temperature compensation and data interpre
 4. Real-time clock temperature - Comes integrated on the RTC breakout board
 5. Open water temperature - 1-wire waterproof temperature sensor DS18B20
 6. Turbidity sensor temperature - 1-wire temperature sensor DS18B20, transistor-type body mounted inside the turbidity sensor.
-<img width="1500" height="2000" alt="20261012_111339" src="https://github.com/user-attachments/assets/23d07ab5-b9ba-476d-912e-0f9f96808df8" />
+<img height="400" alt="20261012_111339" src="https://github.com/user-attachments/assets/23d07ab5-b9ba-476d-912e-0f9f96808df8" />
 
-<img width="1500" height="2000" alt="20261012_111303" src="https://github.com/user-attachments/assets/d0ee357d-b9d1-4ff7-a14c-4ab7977befa2" />
+<img height="400" alt="20261012_111303" src="https://github.com/user-attachments/assets/d0ee357d-b9d1-4ff7-a14c-4ab7977befa2" />
 
 
