@@ -3,7 +3,7 @@ Onboard the Turbidibuoy, we have the following sensors:
 
 2. Turbidity sensor - TST-10, Digikey
 [AAS-920-617C-Thermometrics TST10-022724-web.pdf](https://github.com/user-attachments/files/33316098/AAS-920-617C-Thermometrics.TST10-022724-web.pdf)
-The internal potentiometer is adjusted to 750 ohms (or as close as possible) to obtain sensitive span. 
+The internal potentiometer is adjusted to 750 ohms (or as close as possible) to obtain sensitive span. A 470 ohm resistor needs to be installed in series with the GND line and a 4.7k ohm pull-down resistor needs to be installed on the signal line. 
 <img height="400" alt="20261012_112159" src="https://github.com/user-attachments/assets/2aded5f3-52d2-4d2b-b45c-bfd69d5407a8" />
 
 
