@@ -109,4 +109,4 @@ To test: compensation for high concentration sample
 * However... the residual error for these relationships is relatively high
 * - @ 0 NTU = 9.2mV
 * - @ 121 NTU = 11.3mV
-* - @ 934 NTU = 14.5mV
+* - @ 934 NTU = 24.8mV
