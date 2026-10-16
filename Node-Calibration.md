@@ -30,6 +30,13 @@ For the following plots, temperature compensation of -10.1 mV/degC has been appl
 
 Insights: calibration is linear. Calibration slope is similar between all three units.
 
+# Further IN node calibration
+* Sensor output (mV) is strongly affected by temp (see Temperature calibration)
+* Using these relationships we can get temperature corrected relationship for turbidity at reference temp of say, 15degrees C
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/97987461-8ab6-4ce8-ab0e-e646af8bb9e8" />
+* So the turbidity changes by 2.62 NTU/mV
+* However, the residual standard error ranges from 9.1mV (at 0 NTU) to 14.4mV (at 934 NTU)
+* This corresponds to 9.1 x 2.62 ~ 24 NTU
 
 # Standard calibration procedure - three point calibration
 * Prepare standards: 0 NTU (RO Water), 121 NTU (YSI standard), 934 NTU (YSI standard) 
