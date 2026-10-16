@@ -30,13 +30,6 @@ For the following plots, temperature compensation of -10.1 mV/degC has been appl
 
 Insights: calibration is linear. Calibration slope is similar between all three units.
 
-# Further calibration - Sept/ Oct 2026
-* Followed standard procedure previously specified
-* Used RO water/ tap water (NTU = 0), 121 NTU and 934 NTU standards
-* Several runs over different days and temperatures ranging from 3-26 degrees C
-* Here is the temperature response to the 3 turbidity standards for the IN node
-
-
 
 # Standard calibration procedure - three point calibration
 * Prepare standards: 0 NTU (RO Water), 121 NTU (YSI standard), 934 NTU (YSI standard) 
