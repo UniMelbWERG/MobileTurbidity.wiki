@@ -38,7 +38,9 @@ Insights: calibration is linear. Calibration slope is similar between all three 
 * After correcting for temperature, there is still substantial residual variation in mV.
 * Residual standard errors are approximately 9.1, 11.3 and 24.8 mV at 0, 121 and 934 NTU, respectively.
 * Using the current calibration (~2.62 NTU/mV), approximate 95% residual ranges (±1.96 SE) are:
-0 NTU: ±47 NTU; 121 NTU: ±58 NTU; 934 NTU: ±127 NTU.
+* - 0 NTU: ±47 NTU; 
+* - 121 NTU: ±58 NTU; 
+* - 934 NTU: ±127 NTU.
 * Absolute error increases with turbidity, but relative error decreases: about ±48% at 121 NTU versus ±14% at 934 NTU.
 * These are not formal confidence intervals or final sensor accuracy estimates; they describe the current unexplained scatter around the temperature relationships.
 * Further testing of the standards across temperature is needed to establish the sensor's actual prediction uncertainty. Might also be worth adding another standard. Could be around 500 NTU to fill in the large gap, or around 50-70 NTU which is likely to be closer to our expected measurements
