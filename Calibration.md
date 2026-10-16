@@ -32,10 +32,9 @@ Insights: calibration is linear. Calibration slope is similar between all three 
 
 # Further calibration - Sept/ Oct 2026
 * Followed standard procedure previously specified
-* Used RO water/ tap water (NTU = 0), 121 NTU standard and 934 NTU standard
+* Used RO water/ tap water (NTU = 0), 121 NTU and 934 NTU standards
 * Several runs over different days and temperatures ranging from 3-26 degrees C
-* Full temp range covered for 0 NTU. Coverage more sparse for standards but includes high (26 degrees) and low temps (3 degrees)
-* Here is the temperature response to the 3 turbidity standards for the IN turbidibuoy
+* Here is the temperature response to the 3 turbidity standards for the IN node
 
 
 
