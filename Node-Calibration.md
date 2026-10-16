@@ -32,7 +32,7 @@ Insights: calibration is linear. Calibration slope is similar between all three 
 
 # Further IN node calibration - Sept/ Oct 2026
 * Sensor output (mV) is strongly affected by temp (see Temperature calibration) - about 5-6mV per degC
-* Using these relationships we can get temperature corrected relationship for turbidity at reference temp of say, 15degrees C
+* Using these relationships we can get temperature corrected relationship for turbidity at reference temp of say, 15degC. See below
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/97987461-8ab6-4ce8-ab0e-e646af8bb9e8" />
 
 * After correcting for temperature, there is still substantial residual variation in mV.
