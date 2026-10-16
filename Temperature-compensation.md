@@ -93,3 +93,9 @@ Gisi system: -6 mV/degC
 
 To test: compensation for high concentration sample
 
+# Further temperature calibrations - Sept/ Oct 2026
+* Followed standard procedure previously specified
+* Used RO water/ tap water (NTU = 0), 121 NTU and 934 NTU standards
+* Several runs over different days and temperatures ranging from 3-26 degrees C
+* Here is the temperature response to the 3 turbidity standards for the IN node
+
