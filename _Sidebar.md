@@ -9,7 +9,7 @@
 * [[Power management]]
 * **Calibration**
     * [[Temperature compensation]]
-    * [[Calibration]]
+    * [[Node Calibration]]
 
 * [[Telemetry and Dashboarding]]
  
