@@ -98,4 +98,15 @@ To test: compensation for high concentration sample
 * Used RO water/ tap water (NTU = 0), 121 NTU and 934 NTU standards
 * Several runs over different days and temperatures ranging from 3-26 degrees C
 * Here is the temperature response to the 3 turbidity standards for the IN node
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/a7c432df-c7de-402c-8f7b-e4df86cbc48b" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/1ac2cdc0-cc9c-4e5c-85f9-9f09de505c02" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/c80d6214-f19c-435e-80fa-f7bf0dad40b7" />
 
+* Similar linear relationship to previous tests,
+* - @ 0 NTU = -5.32 mV/degC
+* - @ 121 NTU = -5.72 mV/degC
+* - @ 934 NTU = -6.07 mV/degC
+* However... the residual error for these relationships is relatively high
+* - @ 0 NTU = 9.2mV
+* - @ 121 NTU = 11.3mV
+* - @ 934 NTU = 14.5mV
