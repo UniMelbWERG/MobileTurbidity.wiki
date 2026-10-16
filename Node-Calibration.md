@@ -31,13 +31,17 @@ For the following plots, temperature compensation of -10.1 mV/degC has been appl
 Insights: calibration is linear. Calibration slope is similar between all three units.
 
 # Further IN node calibration - Sept/ Oct 2026
-* Sensor output (mV) is strongly affected by temp (see Temperature calibration)
+* Sensor output (mV) is strongly affected by temp (see Temperature calibration) - about 5-6mV per degC
 * Using these relationships we can get temperature corrected relationship for turbidity at reference temp of say, 15degrees C
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/97987461-8ab6-4ce8-ab0e-e646af8bb9e8" />
 
-* So the turbidity changes by 2.62 NTU/mV
-* However, the residual standard error ranges from 9.1mV (at 0 NTU) to 14.4mV (at 934 NTU)
-* This corresponds to 9.1 x 2.62 ~ 24 NTU
+* After correcting for temperature, there is still substantial residual variation in mV.
+* Residual standard errors are approximately 9.1, 11.3 and 24.8 mV at 0, 121 and 934 NTU, respectively.
+* Using the current calibration (~2.62 NTU/mV), approximate 95% residual ranges (±1.96 SE) are:
+0 NTU: ±47 NTU; 121 NTU: ±58 NTU; 934 NTU: ±127 NTU.
+* Absolute error increases with turbidity, but relative error decreases: about ±48% at 121 NTU versus ±14% at 934 NTU.
+* These are not formal confidence intervals or final sensor accuracy estimates; they describe the current unexplained scatter around the temperature relationships.
+* Further testing of the standards across temperature is needed to establish the sensor's actual prediction uncertainty. Might also be worth adding another standard. Could be around 500 NTU to fill in the large gap, or around 50-70 NTU which is likely to be closer to our expected measurements
 
 # Standard calibration procedure - three point calibration
 * Prepare standards: 0 NTU (RO Water), 121 NTU (YSI standard), 934 NTU (YSI standard) 
