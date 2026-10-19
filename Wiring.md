@@ -1,16 +1,35 @@
 cut 1- 40cm length of 10core ribbon cable which will be used to connect the PCB to the level, turbidity, temperature and leak sensors. 
 **multicore ID        terminal label (from top in image)   what it does**
 
-      -                  GND                               level sensor GND
+      -                  GND                               spare GND
 
-      1 (red stripe)     ALS +                             level sensor +12V
+      10c1 (red stripe)    ALS +                             level sensor +12V
 
-      2                  ALS SIG                           level sensor signal
+      10c2                 ALS SIG                           level sensor signal
 
-      3                  GND                               temperature GND
+      10c3                 GND                               temperature GND
 
-      4                  TEMP +                            temperature sensors pos
+      10c4                 TEMP +                            temperature sensors positive
 
+      10c5                 TEMP DATA                         one-wire temperature data line
+
+      spare                GND                               spare ground
+
+      p1                   PUMP                              pump motor
+
+      p2                   PUMP                              pump motor
+
+      10c6                 GND                               ground used for als sensor and 1-wire temperature sensors
+
+      10c7                 TURB +                            power to the turbidity sensor
+
+      10c8                 TURB SIG                          signal wire from the surbidity sensor
+
+      1                    GND                               solar input ground
+
+      2                    SOLAR +                           solar input positive (pre-regulated only)
+
+The leak detector is connected to cores 10c9 and 10c10.
 
 
 <img height="400" alt="20261008_094206" src="https://github.com/user-attachments/assets/b51f8f3c-6bb7-4fba-b136-cb2e08b63e9d" />
