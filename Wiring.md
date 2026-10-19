@@ -1,6 +1,6 @@
 cut 1- 40cm length of 10core ribbon cable which will be used to connect the PCB to the level, turbidity, temperature and leak sensors. 
 
-**multicore ID             terminal label (see image)        what it does**
+**multicore ID**               **terminal label (see image)**         **what it does**
 
       -                    GND                               spare GND
 
