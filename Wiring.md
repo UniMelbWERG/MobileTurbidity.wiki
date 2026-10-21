@@ -36,3 +36,6 @@ The leak detector is connected to cores 10c9 and 10c10.
 <img height="400" alt="20261008_094206" src="https://github.com/user-attachments/assets/b51f8f3c-6bb7-4fba-b136-cb2e08b63e9d" />
 
 <img height="400" alt="Turbidibuoy_V1rotated" src="https://github.com/user-attachments/assets/441fce8f-3506-4d07-afab-05888e9bf29a" />
+
+<img width="1495" height="1060" alt="WiringTurbidibuoyV1" src="https://github.com/user-attachments/assets/6462b87e-1891-4a56-8bd2-c9352fb55f6d" />
+
